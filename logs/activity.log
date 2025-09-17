@@ -6,3 +6,14 @@
 2025-09-13 13:17:06 - User ID: 2, Activity: User logged in
 2025-09-16 06:32:54 - User ID: 3, Activity: User logged in
 2025-09-17 08:17:47 - User ID: 4, Activity: User logged in
+2025-09-17 15:25:09 - User ID: 5, Activity: User logged in
+2025-09-17 15:25:45 - User ID: 5, Activity: User logged out
+2025-09-17 15:25:56 - User ID: 5, Activity: User logged in
+2025-09-17 15:27:35 - User ID: 5, Activity: User logged out
+2025-09-17 15:28:20 - User ID: 6, Activity: User logged in
+2025-09-17 16:10:47 - User ID: 6, Activity: Order created: #1
+2025-09-17 16:12:03 - User ID: 6, Activity: Order created: #2
+2025-09-17 16:15:15 - User ID: 6, Activity: Order created: #3
+2025-09-17 16:17:22 - User ID: 6, Activity: User logged out
+2025-09-17 16:17:33 - User ID: 6, Activity: User logged in
+2025-09-17 16:18:20 - User ID: 6, Activity: Order created: #4
